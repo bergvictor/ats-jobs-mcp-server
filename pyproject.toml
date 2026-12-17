@@ -1,0 +1,47 @@
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ats-jobs-mcp-server"
+version = "0.1.0"
+description = "Standalone MIT MCP server for querying public Greenhouse, Lever, Ashby, SmartRecruiters, and Recruitee job boards."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{ name = "Victor Berg" }]
+keywords = [
+  "mcp",
+  "mcp-server",
+  "model-context-protocol",
+  "jobs",
+  "ats",
+  "greenhouse",
+  "lever",
+  "ashby",
+  "smartrecruiters",
+  "recruiting",
+  "hiring",
+  "career-page",
+]
+dependencies = [
+  "mcp>=2.0.0,<3",
+  "httpx>=0.27.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
+
+[project.urls]
+Repository = "https://github.com/bergvictor/ats-jobs-mcp-server"
+Issues = "https://github.com/bergvictor/ats-jobs-mcp-server/issues"
+
+[project.scripts]
+ats-jobs-mcp = "ats_jobs_mcp.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ats_jobs_mcp"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
