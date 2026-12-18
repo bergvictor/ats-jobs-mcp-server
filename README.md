@@ -1,4 +1,6 @@
 # ats-jobs-mcp-server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-bergvictor-ats-jobs-mcp-server-aafd2c3a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-bergvictor-ats-jobs-mcp-server-aafd2c3a)
+
 
 Standalone, MIT-licensed Model Context Protocol (MCP) server for querying public Greenhouse, Lever, Ashby, SmartRecruiters, and Recruitee job boards over `stdio`. No API keys are required.
 
