@@ -101,5 +101,6 @@ python -m venv .venv
 ## Related Tools & Guides
 
 - Live ATS career-page checker & hosted 19-ATS Apify Actor (including Workday, Teamtailor, and Jobylon): [vimplement-tools.pages.dev/ats-job-checker](https://vimplement-tools.pages.dev/ats-job-checker/)
+- Guide — ATS Job Board Scraper in Python (Greenhouse, Lever & Ashby public JSON APIs): [vimplement-tools.pages.dev/guides/ats-job-board-scraper-greenhouse-lever-ashby-python](https://vimplement-tools.pages.dev/guides/ats-job-board-scraper-greenhouse-lever-ashby-python/)
 - Guide — Connecting Claude Code & Cursor to live public data APIs via MCP: [vimplement-tools.pages.dev/guides/claude-code-mcp-data-apis](https://vimplement-tools.pages.dev/guides/claude-code-mcp-data-apis/)
 - Done-for-you 48h async pipeline setup ($299 flat): [vimplement-tools.pages.dev/dfy-setup/?preset=b2b](https://vimplement-tools.pages.dev/dfy-setup/?preset=b2b)
