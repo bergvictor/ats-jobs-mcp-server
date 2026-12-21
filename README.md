@@ -98,7 +98,8 @@ python -m venv .venv
 
 [MIT](LICENSE)
 
-## Related
+## Related Tools & Guides
 
-For bulk crawling or coverage across 19 ATS platforms including Workday, Teamtailor, and Jobylon,
-see the hosted Apify Actor at [vimplement-tools.pages.dev/ats-job-checker](https://vimplement-tools.pages.dev/ats-job-checker/).
+- Live ATS career-page checker & hosted 19-ATS Apify Actor (including Workday, Teamtailor, and Jobylon): [vimplement-tools.pages.dev/ats-job-checker](https://vimplement-tools.pages.dev/ats-job-checker/)
+- Guide — Connecting Claude Code & Cursor to live public data APIs via MCP: [vimplement-tools.pages.dev/guides/claude-code-mcp-data-apis](https://vimplement-tools.pages.dev/guides/claude-code-mcp-data-apis/)
+- Done-for-you 48h async pipeline setup ($299 flat): [vimplement-tools.pages.dev/dfy-setup/?preset=b2b](https://vimplement-tools.pages.dev/dfy-setup/?preset=b2b)
