@@ -25,6 +25,17 @@ All four tools are read-only, return compact JSON, and clamp `limit` and `limit_
 
 When `ats="auto"`, all five endpoints are queried concurrently and the first non-empty match in order (`greenhouse`, `lever`, `ashby`, `smartrecruiters`, `recruitee`) is returned. Each normalized job record contains `id`, `title`, `location`, `department`, `employment_type`, `remote`, `posted_at`, `url`, and `ats`.
 
+## Local `stdio` vs Hosted Cloud (Apify PPE) vs `$299` Turnkey Setup
+
+Use this free MIT server for interactive 5-ATS job board lookups (`<=50` roles per call) in Claude or Cursor. When you need all 19 ATS platforms (including Workday, Teamtailor, and Jobylon), unattended daily cron schedules, stateful `onlyNewJobs` deduplication, bulk CSV/JSON exports, or Slack/Teams/CRM/n8n hiring-signal alerts:
+
+| Option | Pricing | What You Get |
+| --- | --- | --- |
+| **Local `stdio` MCP (this repo)** | `$0` (MIT, zero keys) | Interactive Greenhouse, Lever, Ashby, SmartRecruiters & Recruitee lookups inside Claude Desktop, Cursor, or Claude Code (up to 10 companies/call) |
+| **Hosted Apify PPE Actor** | `$2 / 1,000` jobs (`$5/mo` free Apify credit, `$0` idle) | [Career Site & ATS Jobs Scraper API (19 ATS platforms)](https://apify.com/vimplement/career-site-jobs) — cron schedules, `onlyNewJobs` dedup, bulk CSV/JSON & webhook triggers |
+| **Live Browser Checker, Guide & n8n** | `$0` (no signup / MIT JSON) | [Live ATS Job Checker](https://vimplement-tools.pages.dev/ats-job-checker/) · [Guide: ATS Job Board Scraper in Python](https://vimplement-tools.pages.dev/guides/ats-job-board-scraper-greenhouse-lever-ashby-python/) · [n8n Workflow #07](https://vimplement-tools.pages.dev/n8n-templates/) |
+| **Done-For-You 48h Async Setup** | `$299` flat (`$0` retainer) | [Wire daily target-account hiring alerts into Slack, Teams, HubSpot, Clay, Sheets, or n8n in 48h](https://vimplement-tools.pages.dev/dfy-setup/?preset=b2b) |
+
 ## Installation
 
 Run directly with `uvx`:
@@ -100,7 +111,5 @@ python -m venv .venv
 
 ## Related Tools & Guides
 
-- Live ATS career-page checker & hosted 19-ATS Apify Actor (including Workday, Teamtailor, and Jobylon): [vimplement-tools.pages.dev/ats-job-checker](https://vimplement-tools.pages.dev/ats-job-checker/)
-- Guide — ATS Job Board Scraper in Python (Greenhouse, Lever & Ashby public JSON APIs): [vimplement-tools.pages.dev/guides/ats-job-board-scraper-greenhouse-lever-ashby-python](https://vimplement-tools.pages.dev/guides/ats-job-board-scraper-greenhouse-lever-ashby-python/)
 - Guide — Connecting Claude Code & Cursor to live public data APIs via MCP: [vimplement-tools.pages.dev/guides/claude-code-mcp-data-apis](https://vimplement-tools.pages.dev/guides/claude-code-mcp-data-apis/)
-- Done-for-you 48h async pipeline setup ($299 flat): [vimplement-tools.pages.dev/dfy-setup/?preset=b2b](https://vimplement-tools.pages.dev/dfy-setup/?preset=b2b)
+- Full 22-tool hosted MCP toolkit: [github.com/bergvictor/vimplement-mcp-toolkit](https://github.com/bergvictor/vimplement-mcp-toolkit)
