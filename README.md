@@ -32,9 +32,22 @@ Use this free MIT server for interactive 5-ATS job board lookups (`<=50` roles p
 | Option | Pricing | What You Get |
 | --- | --- | --- |
 | **Local `stdio` MCP (this repo)** | `$0` (MIT, zero keys) | Interactive Greenhouse, Lever, Ashby, SmartRecruiters & Recruitee lookups inside Claude Desktop, Cursor, or Claude Code (up to 10 companies/call) |
+| **Zero-Install Remote MCP & x402 (Base USDC)** | `$0` MCP preview · `$0.005/call` Base USDC (`eip155:8453`, zero API key) | Streamable HTTP MCP at [vimplement-tools.pages.dev/api/mcp](https://vimplement-tools.pages.dev/api/mcp) · Pay-per-call bulk JSON: [`/api/x402/jobs`](https://vimplement-tools.pages.dev/api/x402/jobs) (`$0.005`, up to 100 jobs) · [x402 Docs](https://vimplement-tools.pages.dev/x402/) · [`/.well-known/x402`](https://vimplement-tools.pages.dev/.well-known/x402) |
 | **Hosted Apify PPE Actor** | `$2 / 1,000` jobs (`$5/mo` free Apify credit, `$0` idle) | [Career Site & ATS Jobs Scraper API (19 ATS platforms)](https://apify.com/vimplement/career-site-jobs) — cron schedules, `onlyNewJobs` dedup, bulk CSV/JSON & webhook triggers |
 | **Live Browser Checker, Guide & n8n** | `$0` (no signup / MIT JSON) | [Live ATS Job Checker](https://vimplement-tools.pages.dev/ats-job-checker/) · [Guide: ATS Job Board Scraper in Python](https://vimplement-tools.pages.dev/guides/ats-job-board-scraper-greenhouse-lever-ashby-python/) · [n8n Workflow #07](https://vimplement-tools.pages.dev/n8n-templates/) |
 | **Done-For-You 48h Async Setup** | `$299` flat (`$0` retainer) | [Wire daily target-account hiring alerts into Slack, Teams, HubSpot, Clay, Sheets, or n8n in 48h](https://vimplement-tools.pages.dev/dfy-setup/?preset=b2b) |
+
+### Zero-Install Remote MCP & x402 Base USDC Pay-Per-Call
+
+Skip local `uvx`/Python installs by connecting directly to the hosted Streamable HTTP MCP server (zero API key required):
+
+```bash
+claude mcp add --transport http vimplement-live https://vimplement-tools.pages.dev/api/mcp
+```
+
+Cursor / Claude Desktop `mcp.json`: `{"mcpServers": {"vimplement-live": {"url": "https://vimplement-tools.pages.dev/api/mcp"}}}`
+
+For direct pay-per-call bulk JSON on Base Mainnet USDC (`eip155:8453`, zero accounts or API keys): [`/api/x402/jobs`](https://vimplement-tools.pages.dev/api/x402/jobs) (`$0.005`, up to 100 jobs) — see [x402 Docs](https://vimplement-tools.pages.dev/x402/) and [`/.well-known/x402`](https://vimplement-tools.pages.dev/.well-known/x402).
 
 ## Installation
 
