@@ -2,6 +2,16 @@
 
 Standalone, MIT-licensed Model Context Protocol (MCP) server for querying public Greenhouse, Lever, Ashby, SmartRecruiters, and Recruitee job boards over `stdio`. No API keys are required.
 
+## Instant Hosted Cloud Access (Zero Local Setup)
+
+Skip local `uvx`/Python setup — query ATS job boards directly over hosted MCP, pay per call in Base USDC with no API key, or monitor 19 ATS platforms on schedule with Card/PayPal:
+
+| Access Mode | Pricing & Billing | Direct Live Endpoints |
+| --- | --- | --- |
+| **Free Preview Remote MCP** | **`$0`** (zero auth, zero install) | [`vimplement-tools.pages.dev/api/mcp`](https://vimplement-tools.pages.dev/api/mcp) — `15` zero-auth tools + `x402_bulk_data_query` |
+| **Pure Pay-Per-Call x402 MCP / REST** | **`$0.005–$0.01 / call`** (Base USDC, no API key) | [`vimplement-tools.pages.dev/api/x402/mcp`](https://vimplement-tools.pages.dev/api/x402/mcp) · [`vimplement-tools.pages.dev/x402/`](https://vimplement-tools.pages.dev/x402/) (25 PaidByBots-verified Base USDC endpoints incl. [`/api/x402/jobs`](https://vimplement-tools.pages.dev/api/x402/jobs)) |
+| **Managed Bulk API on Apify Store** | **`$2 / 1k`** (`$1–$4/1k` suite, Card/PayPal live) | [Career Site & ATS Jobs Scraper API (19 ATS Platforms)](https://apify.com/vimplement/career-site-jobs) — Workday, Greenhouse, Lever, Ashby, Teamtailor, `onlyNewJobs` dedup & schedules |
+
 ## Tools
 
 | Tool | Parameters | Defaults | Purpose |
